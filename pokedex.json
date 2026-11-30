@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nome": "Charizard",
+    "tipo": "FOGO",
+    "hp_max": 120,
+    "golpes": [
+      { "nome": "Lança-Chamas", "dano": 35, "precisao": 90 },
+      { "nome": "Asa de Aço", "dano": 25, "precisao": 95 },
+      { "nome": "Giro de Fogo", "dano": 20, "precisao": 100 },
+      { "nome": "Explosão de Fogo", "dano": 50, "precisao": 70 }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Blastoise",
+    "tipo": "AGUA",
+    "hp_max": 130,
+    "golpes": [
+      { "nome": "Hidro Bomba", "dano": 45, "precisao": 80 },
+      { "nome": "Jato d'Água", "dano": 25, "precisao": 100 },
+      { "nome": "Mordida", "dano": 20, "precisao": 100 },
+      { "nome": "Quebra-Crânio", "dano": 40, "precisao": 85 }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Venusaur",
+    "tipo": "PLANTA",
+    "hp_max": 125,
+    "golpes": [
+      { "nome": "Raio Solar", "dano": 50, "precisao": 75 },
+      { "nome": "Chicote de Vinha", "dano": 25, "precisao": 100 },
+      { "nome": "Folha Navalha", "dano": 30, "precisao": 95 },
+      { "nome": "Bomba de Lodo", "dano": 35, "precisao": 90 }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Arcanine",
+    "tipo": "FOGO",
+    "hp_max": 115,
+    "golpes": [
+      { "nome": "Presa de Fogo", "dano": 25, "precisao": 95 },
+      { "nome": "Velocidade Extrema", "dano": 30, "precisao": 100 },
+      { "nome": "Roda de Fogo", "dano": 35, "precisao": 90 },
+      { "nome": "Superaquecimento", "dano": 55, "precisao": 65 }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Gyarados",
+    "tipo": "AGUA",
+    "hp_max": 120,
+    "golpes": [
+      { "nome": "Cascata", "dano": 35, "precisao": 100 },
+      { "nome": "Fúria do Dragão", "dano": 30, "precisao": 95 },
+      { "nome": "Hidro Pulso", "dano": 25, "precisao": 100 },
+      { "nome": "Hiper Raio", "dano": 55, "precisao": 70 }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Sceptile",
+    "tipo": "PLANTA",
+    "hp_max": 110,
+    "golpes": [
+      { "nome": "Lâmina de Folha", "dano": 35, "precisao": 100 },
+      { "nome": "Ataque Rápido", "dano": 20, "precisao": 100 },
+      { "nome": "Giga Dreno", "dano": 30, "precisao": 95 },
+      { "nome": "Tempestade de Folhas", "dano": 50, "precisao": 75 }
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Infernape",
+    "tipo": "FOGO",
+    "hp_max": 110,
+    "golpes": [
+      { "nome": "Soco de Fogo", "dano": 30, "precisao": 100 },
+      { "nome": "Combate Próximo", "dano": 45, "precisao": 85 },
+      { "nome": "Brasa", "dano": 20, "precisao": 100 },
+      { "nome": "Bombardeio de Chamas", "dano": 50, "precisao": 75 }
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Feraligatr",
+    "tipo": "AGUA",
+    "hp_max": 125,
+    "golpes": [
+      { "nome": "Presa de Gelo", "dano": 25, "precisao": 95 },
+      { "nome": "Cauda d'Água", "dano": 35, "precisao": 90 },
+      { "nome": "Arranhar", "dano": 20, "precisao": 100 },
+      { "nome": "Hidro Canhão", "dano": 50, "precisao": 75 }
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Torterra",
+    "tipo": "PLANTA",
+    "hp_max": 135,
+    "golpes": [
+      { "nome": "Terremoto", "dano": 40, "precisao": 90 },
+      { "nome": "Esfera de Energia", "dano": 30, "precisao": 100 },
+      { "nome": "Mordida Crunch", "dano": 25, "precisao": 100 },
+      { "nome": "Bolo de Madeira", "dano": 45, "precisao": 80 }
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Typhlosion",
+    "tipo": "FOGO",
+    "hp_max": 115,
+    "golpes": [
+      { "nome": "Roda de Fogo", "dano": 25, "precisao": 100 },
+      { "nome": "Lança-Chamas", "dano": 35, "precisao": 95 },
+      { "nome": "Golpe Veloz", "dano": 20, "precisao": 100 },
+      { "nome": "Erupção", "dano": 55, "precisao": 70 }
+    ]
+  }
+]
