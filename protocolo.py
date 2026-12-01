@@ -12,8 +12,27 @@ def enviar_json(sock, dados_dict):
 # dados = sock.recv(4096) le ate 4096 bytes enviados
 # decode transforma bytes em texto
 def receber_json(sock):
-    dados = sock.recv(4096).decode('utf-8')
-    return json.loads(dados)
+    try:
+        dados = sock.recv(4096).decode('utf-8')
+        if not dados:
+            return None
+        return json.loads(dados)
+    except (ConnectionResetError, json.JSONDecodeError):
+        return None
+
+
+def catalogo():
+    with open("pokedex.json", "r", encoding='utf-8') as a:
+        pokemons = json.load(a)
+
+    dicionario = {}
+    for p in pokemons:
+        dicionario[p["id"]] = p
+
+    return dicionario
+
+    
+
 
 # ENVIAR :
 # dicionário
